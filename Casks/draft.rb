@@ -2,15 +2,15 @@
 cask "draft" do
   app "Draft.app"
 
-  version "0.1.2"
+  version "0.1.3"
 
   on_macos do
     on_arm do
-      sha256 "42ed286c548a98d1e5389838c4f22491e4c2c3db17330b3c42e8f27748998af6"
+      sha256 "0c69140092d64e27265104f2d043eba5525a4c0eb11b7c811cdd82e869bcee6e"
       url "https://github.com/bionis-labs/draft/releases/download/v#{version}/draft_#{version}_darwin_arm64.zip"
     end
     on_intel do
-      sha256 "9583ecdcc29e70d463d714ad201f8a425f29b51d0abef044a88a991165ff07ca"
+      sha256 "6fb13b15c6849a3d5563778d7ece8a93e0f858906e1e7dd432a630c36e185971"
       url "https://github.com/bionis-labs/draft/releases/download/v#{version}/draft_#{version}_darwin_amd64.zip"
     end
   end
