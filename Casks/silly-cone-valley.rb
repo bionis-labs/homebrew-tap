@@ -1,12 +1,12 @@
 cask "silly-cone-valley" do
-  version "0.1.54"
+  version "0.1.55"
 
   on_arm do
-    sha256 "ff3811bf58671cc0ca669172dae44d9ceab95681ef78b73b6d5c28a30d69586a"
+    sha256 "24d04377d12934212a5238dde9471db129d67d172f6b2655548b4319558cef8d"
     url "https://github.com/bionis-labs/silly-cone-valley/releases/download/v#{version}/scv_#{version}_darwin_arm64.zip"
   end
   on_intel do
-    sha256 "2939f090e08535a85e69a061e5225d84d72d3c51ed3400b113485842101ba0a1"
+    sha256 "7bb2403b25617144657d3c04e2765e8797e37cca27727dae5c65450d5924f2a1"
     url "https://github.com/bionis-labs/silly-cone-valley/releases/download/v#{version}/scv_#{version}_darwin_amd64.zip"
   end
 
